@@ -8,7 +8,7 @@ I’m a data analyst who loves bridging the gap between raw numbers and actionab
 I specialize in creating robust data models using DAX and automating messy workflows in Excel and Power Query.
 ## Current Focus: 
 I'm currently exploring advanced data modeling techniques and refining my SQL performance tuning.
-## Ask Me About: 
+## Ask Me About:  
 DAX troubleshooting, nested Power Query transformations, or why I still think Excel is a powerhouse tool for quick analysis.
 # Tech Stack 🛠️
 ## Visualization: 
